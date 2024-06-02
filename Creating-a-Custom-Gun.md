@@ -1,1 +1,3 @@
 Go to the [Custom Gun Generator](https://raidenxd2.github.io/BeanShootout-CustomGunGenerator) and fill out all of the info.\
+NOTE: The image MUST be an actual .png file if it was renamed to .png from another image format, it will NOT work.\
+To convert an image not in .png format, go [here](https://cloudconvert.com/image-converter) and select the image type you are converting from in the 1st slot and select png in the 2nd slot then select your file and press convert
